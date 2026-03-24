@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+langchain
+langgraph
+openai
+tiktoken
+python-docx
+openai>=1.0.0
+python-dotenv

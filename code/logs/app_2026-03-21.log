@@ -1,0 +1,50 @@
+2026-03-21 12:25:38,064 - INFO - Starting ZIP extraction
+2026-03-21 12:25:38,107 - INFO - ZIP extracted to: temp
+2026-03-21 12:25:38,158 - INFO - Total files: 9
+2026-03-21 12:25:38,158 - INFO - File types: {'gitignore': 1, 'json': 3, 'no_ext': 1, 'md': 1, 'txt': 1, 'py': 2}
+2026-03-21 12:25:38,163 - INFO - Sanitized 1 files
+2026-03-21 12:25:38,164 - INFO - Sanitized 6 files
+2026-03-21 12:25:38,164 - INFO - Sanitization complete
+2026-03-21 12:25:38,164 - ERROR - run_hybrid_pipeline() missing 1 required positional argument: 'logger'
+2026-03-21 12:31:11,621 - INFO - Starting ZIP extraction
+2026-03-21 12:31:11,675 - INFO - ZIP extracted to: temp
+2026-03-21 12:31:11,718 - INFO - Total files: 9
+2026-03-21 12:31:11,718 - INFO - File types: {'gitignore': 1, 'json': 3, 'no_ext': 1, 'md': 1, 'txt': 1, 'py': 2}
+2026-03-21 12:31:11,718 - INFO - Sanitized 1 files
+2026-03-21 12:31:11,718 - INFO - Sanitized 6 files
+2026-03-21 12:31:11,727 - INFO - Sanitization complete
+2026-03-21 12:31:11,730 - INFO - Starting Hybrid Pipeline
+2026-03-21 12:31:11,731 - INFO - Running parallel agents
+2026-03-21 12:31:11,733 - INFO - Final prompt prepared
+2026-03-21 12:31:11,734 - INFO - Hybrid pipeline completed
+2026-03-21 12:31:31,140 - INFO - Streaming completed
+2026-03-21 12:31:31,219 - INFO - Document saved: output.docx
+2026-03-21 13:06:17,873 - INFO - Starting ZIP extraction
+2026-03-21 13:06:17,920 - INFO - ZIP extracted to: temp
+2026-03-21 13:06:17,956 - INFO - Total files: 9
+2026-03-21 13:06:17,956 - INFO - Folder tree + file summary generated
+2026-03-21 13:06:17,956 - ERROR - bad escape \m at position 2
+2026-03-21 13:10:55,005 - INFO - Starting ZIP extraction
+2026-03-21 13:10:55,047 - INFO - ZIP extracted to: temp
+2026-03-21 13:10:55,080 - INFO - Total files: 9
+2026-03-21 13:10:55,086 - INFO - Folder tree + file summary generated
+2026-03-21 13:10:55,091 - INFO - Sanitized 1 files
+2026-03-21 13:10:55,096 - INFO - Sanitized 6 files
+2026-03-21 13:10:55,100 - INFO - Sanitization complete
+2026-03-21 13:10:55,105 - ERROR - run_hybrid_pipeline() takes 2 positional arguments but 4 were given
+2026-03-21 13:14:16,682 - INFO - Starting ZIP extraction
+2026-03-21 13:14:16,723 - INFO - ZIP extracted to: temp
+2026-03-21 13:14:16,756 - INFO - Total files: 9
+2026-03-21 13:14:16,756 - INFO - Folder tree + file summary generated
+2026-03-21 13:14:16,768 - INFO - Sanitized 1 files
+2026-03-21 13:14:16,774 - INFO - Sanitized 6 files
+2026-03-21 13:14:16,774 - INFO - Sanitization complete
+2026-03-21 13:14:16,774 - INFO - Starting Hybrid Pipeline
+2026-03-21 13:14:16,774 - INFO - Preparing quick scan
+2026-03-21 13:14:16,774 - INFO - Running parallel agents
+2026-03-21 13:14:16,780 - INFO - Building final prompt
+2026-03-21 13:14:16,780 - INFO - Final prompt prepared
+2026-03-21 13:14:16,782 - INFO - Hybrid pipeline completed
+2026-03-21 13:14:16,783 - INFO - [LLM CALL 1] Purpose: documentation_generation
+2026-03-21 13:14:56,686 - INFO - Streaming completed
+2026-03-21 13:14:56,694 - INFO - Document saved: call-recording-cleaner-api_readme.md

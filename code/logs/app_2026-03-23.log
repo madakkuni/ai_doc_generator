@@ -1,0 +1,53 @@
+2026-03-23 20:50:00,272 - INFO - Starting ZIP extraction
+2026-03-23 20:50:00,314 - INFO - ZIP extracted to: temp
+2026-03-23 20:50:00,445 - INFO - Total files: 16
+2026-03-23 20:50:00,449 - INFO - Folder tree + file summary generated
+2026-03-23 20:50:00,463 - INFO - Sanitized 1 files
+2026-03-23 20:50:00,472 - INFO - Sanitized 6 files
+2026-03-23 20:50:00,485 - INFO - Sanitized 11 files
+2026-03-23 20:50:00,500 - INFO - Sanitized 16 files
+2026-03-23 20:50:00,503 - INFO - Sanitization complete
+2026-03-23 20:50:00,503 - INFO - Starting Hybrid Pipeline
+2026-03-23 20:50:00,505 - INFO - Preparing quick scan
+2026-03-23 20:50:00,505 - INFO - Running parallel agents
+2026-03-23 20:50:00,509 - INFO - Building final prompt
+2026-03-23 20:50:00,509 - INFO - Final prompt prepared
+2026-03-23 20:50:00,509 - INFO - Hybrid pipeline completed
+2026-03-23 20:50:00,512 - INFO - [LLM CALL 1] Purpose: documentation_generation
+2026-03-23 20:50:40,571 - INFO - [LLM CALL 1] Tokens → Input: 18933, Output: 1901
+2026-03-23 20:50:40,577 - INFO - Streaming completed
+2026-03-23 20:50:40,584 - INFO - Document saved: invoice_extraction-master_readme.md
+2026-03-23 20:52:02,370 - INFO - Starting ZIP extraction
+2026-03-23 20:52:02,409 - INFO - ZIP extracted to: temp
+2026-03-23 20:52:02,456 - INFO - Total files: 7
+2026-03-23 20:52:02,463 - INFO - Folder tree + file summary generated
+2026-03-23 20:52:02,467 - INFO - Sanitized 1 files
+2026-03-23 20:52:02,482 - INFO - Sanitized 6 files
+2026-03-23 20:52:02,490 - INFO - Sanitization complete
+2026-03-23 20:52:02,493 - INFO - Starting Hybrid Pipeline
+2026-03-23 20:52:02,494 - INFO - Preparing quick scan
+2026-03-23 20:52:02,494 - INFO - Running parallel agents
+2026-03-23 20:52:02,497 - INFO - Building final prompt
+2026-03-23 20:52:02,497 - INFO - Final prompt prepared
+2026-03-23 20:52:02,497 - INFO - Hybrid pipeline completed
+2026-03-23 20:52:02,500 - INFO - [LLM CALL 2] Purpose: documentation_generation
+2026-03-23 20:52:36,697 - INFO - [LLM CALL 2] Tokens → Input: 7006, Output: 1785
+2026-03-23 20:52:36,697 - INFO - Streaming completed
+2026-03-23 20:52:36,707 - INFO - Document saved: invoice_extraction-master_readme.md
+2026-03-23 20:53:03,701 - INFO - Starting ZIP extraction
+2026-03-23 20:53:03,721 - INFO - ZIP extracted to: temp
+2026-03-23 20:53:03,757 - INFO - Total files: 7
+2026-03-23 20:53:03,769 - INFO - Folder tree + file summary generated
+2026-03-23 20:53:03,778 - INFO - Sanitized 1 files
+2026-03-23 20:53:03,795 - INFO - Sanitized 6 files
+2026-03-23 20:53:03,795 - INFO - Sanitization complete
+2026-03-23 20:53:03,795 - INFO - Starting Hybrid Pipeline
+2026-03-23 20:53:03,795 - INFO - Preparing quick scan
+2026-03-23 20:53:03,795 - INFO - Running parallel agents
+2026-03-23 20:53:03,801 - INFO - Building final prompt
+2026-03-23 20:53:03,801 - INFO - Final prompt prepared
+2026-03-23 20:53:03,801 - INFO - Hybrid pipeline completed
+2026-03-23 20:53:03,805 - INFO - [LLM CALL 3] Purpose: documentation_generation
+2026-03-23 20:53:36,190 - INFO - [LLM CALL 3] Tokens → Input: 7006, Output: 1861
+2026-03-23 20:53:36,192 - INFO - Streaming completed
+2026-03-23 20:53:36,200 - INFO - Document saved: invoice_extraction-master_readme.md

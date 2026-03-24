@@ -1,0 +1,15 @@
+ai_doc_generator
+|-- code
+|   |-- app.py
+|   |-- core
+|   |   |-- doc_generator.py
+|   |   |-- processor.py
+|   |   |-- prompts.py
+|   |   |-- sanitizer.py
+|   |   `-- workflow.py
+|   |-- logs
+|   `-- utils
+|       |-- helpers.py
+|       `-- logger.py
+|-- requirements.txt
+`-- structure.txt
